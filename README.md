@@ -91,23 +91,18 @@ The following results are based on delivered orders:
 Python was used to create 13 visualizations using Matplotlib and Seaborn.
 
 ### Monthly Net Sales Trend
-
 ![Monthly Sales Trend](visualizations/01_monthly_sales_trend.png)
 
 ### Net Sales by Product Category
-
 ![Category Sales](visualizations/02_category_sales.png)
 
 ### Top 10 Products by Net Sales
-
 ![Top Products](visualizations/04_top_10_products.png)
 
 ### Profit Margin by Discount Band
-
 ![Discount Profit Margin](visualizations/07_discount_profit_margin.png)
 
 ### Monthly Net Sales Heatmap
-
 ![Monthly Sales Heatmap](visualizations/11_monthly_sales_heatmap.png)
 
 See the [visualizations folder](visualizations/) for all 13 charts.
