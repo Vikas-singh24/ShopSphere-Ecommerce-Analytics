@@ -19,6 +19,33 @@ The project follows an end-to-end analytics workflow, starting with data validat
 - **Excel:** PivotTables, charts, slicers, and interactive reporting
 - **Power BI:** Interactive dashboard and business intelligence
 
+
+## MySQL Analysis
+
+Used MySQL to perform data exploration, data validation, joins, aggregations, and business analysis.
+
+### SQL Concepts Used
+- Database and table exploration
+- SELECT, WHERE, GROUP BY, ORDER BY
+- INNER JOIN across multiple tables
+- Aggregate functions (SUM, COUNT, AVG)
+- CASE statements for business categorization
+- Subqueries
+- Date functions
+- Business KPI calculations
+
+### Business Analysis
+- Delivered sales and profit KPIs
+- Category and regional performance
+- Customer segment analysis
+- Discount impact on profitability
+- Top 10 products and customers
+- Monthly sales trends
+- Payment method analysis
+- Repeat vs one-time customer analysis
+
+**SQL Script:** `sql/ShopSphere_Analysis.sql`
+
 ## Dataset Overview
 
 The project uses a synthetic e-commerce dataset containing four CSV files:
@@ -98,14 +125,32 @@ The Power BI report contains three analytical pages:
 ```text
 ShopSphere-Ecommerce-Analytics/
 │
+├── python/
+│   └── analysis.py
+│
+├── sql/
+│   └── ShopSphere_Analysis.sql
+│
 ├── visualizations/
 │   ├── 01_monthly_sales_trend.png
 │   ├── 02_category_sales.png
-│   └── ... (13 charts)
+│   ├── 03_regional_sales.png
+│   ├── 04_top_10_products.png
+│   ├── 05_category_profit_margin.png
+│   ├── 06_customer_segment_sales.png
+│   ├── 07_discount_profit_margin.png
+│   ├── 08_order_status_distribution.png
+│   ├── 09_top_10_customers.png
+│   ├── 10_category_gross_profit.png
+│   ├── 11_monthly_sales_heatmap.png
+│   ├── 12_correlation_heatmap.png
+│   └── 13_net_sales_boxplot.png
 │
-├── README.md
+├── powerbi/
+│   ├── ShopSphere_Ecommerce_Analytics.pbix
+│   └── ShopSphere_Dashboard.pdf
 │
-└── Additional project files
+└── README.md
 ```
 
 ## Project Objective
